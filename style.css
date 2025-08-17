@@ -1,0 +1,292 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  background: #fff;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  position: sticky;
+  top: 0;
+  background: rgb(66, 31, 31);
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: rgb(214, 178, 130);
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 20px;
+  background: #fafafa;
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 280px;
+}
+
+.hero-text h1 {
+  font-size: 2rem;
+  color: rgb(88, 30, 30);
+}
+
+.hero-text span {
+  color: rgb(214, 178, 130);
+}
+
+.hero-img {
+  flex: 1;
+  text-align: center;
+}
+
+.hero-img img {
+  width: 100%;
+  max-width: 500px;
+  max-height: 400px;
+  object-fit: contain;
+  background: #f8f8f8;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/* Sections */
+.section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: rgb(88, 30, 30);
+}
+
+/* Product Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 420px; /* consistent card height */
+  text-align: center;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  max-height: 250px; /* keeps uniform size */
+  object-fit: contain; /* avoids blur */
+  background: #f8f8f8;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  padding: 10px;
+}
+
+.price {
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.offer {
+  color: rgb(255, 73, 28);
+  font-weight: bold;
+}
+
+/* Highlight Section (Wall Clocks) */
+.highlight {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 30px;
+  padding: 50px 20px;
+  background: #f5f5f5;
+}
+
+.highlight-img,
+.highlight-text {
+  flex: 1;
+  min-width: 280px;
+}
+
+.highlight-img img {
+  width: 100%;
+  max-width: 400px;
+  max-height: 300px;
+  object-fit: contain;
+  background: #f8f8f8;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.highlight-text h2 {
+  font-size: 2rem;
+  color: rgb(0, 102, 102);
+}
+
+/* Banner Section (Curtains) */
+
+.banner {
+  background: url("https://media.designcafe.com/wp-content/uploads/2020/11/30204327/modern-curtain-designs-for-living-room.jpg")
+    center center / cover no-repeat;
+  color: rgb(214, 178, 130);
+  text-align: center;
+  padding: 100px 20px;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* fixes blur effect */
+  background-attachment: fixed; /* creates a parallax effect */
+  image-rendering: crisp-edges; /* sharper scaling */
+  image-rendering: -webkit-optimize-contrast;
+}
+
+.banner h2 {
+  font-size: 2.5rem;
+}
+
+/* Buttons */
+.btn-primary,
+.btn-secondary {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.btn-primary {
+  background: rgb(88, 30, 30);
+  color: #fff;
+  border: none;
+}
+
+.btn-secondary {
+  background: #fff;
+  color: rgb(88, 30, 30);
+  border: 2px solid rgb(88, 30, 30);
+}
+
+.btn-primary:hover,
+.btn-secondary:hover {
+  transform: scale(1.1);
+}
+
+/* Footer */
+footer {
+  background: rgb(54, 27, 27);
+  color: rgb(214, 178, 130);
+  padding: 40px 20px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+}
+
+.footer-grid h4 {
+  margin-bottom: 15px;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid #444;
+  padding-top: 10px;
+  font-size: 0.9rem;
+}
+
+/* Responsive Navbar */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    right: 0;
+    top: 60px;
+    background: rgb(66, 31, 31);
+    width: 200px;
+    padding: 20px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+
+/* Scroll Animations */
+.hidden {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
